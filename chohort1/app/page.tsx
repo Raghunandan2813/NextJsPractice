@@ -58,6 +58,12 @@ export default function Home() {
           >
             Documentation
           </a>
+          <a
+            className="flex h-12 w-full items-center justify-center rounded-full bg-blue-600 px-5 text-white transition-all hover:bg-blue-500 font-medium md:w-[158px] shadow-lg shadow-blue-500/20"
+            href="/login"
+          >
+            Login
+          </a>
         </div>
       </main>
     </div>
